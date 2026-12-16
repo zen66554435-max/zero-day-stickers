@@ -1,15 +1,15 @@
-# ZERO DAY STICKERS
+# ZERO DAY TEAM
 
-ZERO DAY Team sticker creation studio.
+الموقع الرسمي لفريق ZERO DAY، مع الحفاظ على استوديو الملصقات كمشروع مستقل داخل نفس المستودع.
 
-## Included
-- Responsive Arabic RTL interface
-- Curated sticker starter library
-- Image upload and local preview
-- Text, emoji, color and outline customization
-- WebP and PNG export
+## الصفحات
+- `index.html`: الموقع التعريفي الرسمي للفريق.
+- `stickers.html`: استوديو ZERO DAY STICKERS الأصلي، محفوظ كما كان.
+- `assets/site.css`: نظام التصميم والأنماط المتجاوبة للموقع الرسمي.
+- `assets/site.js`: تفاعلات القائمة والتنقل.
 
-## Run
-Open `index.html` in a modern browser or deploy the repository as a static site.
+## النشر
+المشروع Static HTML/CSS/JS، ويمكن نشره مباشرة عبر GitHub Pages أو Cloudflare Pages من جذر المستودع.
 
-All image editing happens locally in the visitor's browser.
+## ملاحظة
+استوديو الملصقات الأصلي محفوظ دون تغيير وظيفته؛ الصفحة الرئيسية الجديدة هي بوابة الفريق وتربط إلى الاستوديو.
