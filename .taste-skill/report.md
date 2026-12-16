@@ -1,0 +1,4 @@
+# Taste Skill build report
+Taste Skill 2.5 guidance applied to the static software page: page-kind metadata, Arabic/English copy, category-first headline, one hard fact (3 work areas), restrained technical hero, real HTML workflow UI, one CSS effect, one type-led moment, equal wrap edges, responsive layouts, keyboard skip link, labelled menu and language control, reduced-motion handling, hover/press feedback, and no invented people, customers, metrics, certifications, or contact details.
+Repository preservation: stickers.html, assets/site.css and assets/site.js are not modified by this change.
+Validation limitation: the Taste Skill Node/Chromium gate, screenshots, copy-lint, consistency and perf scripts were not executable through the connected GitHub/Cloudflare tools in this session. Do not treat the design as having passed those checks. Cloudflare deployment status and live HTTP response are checked separately after commit.
