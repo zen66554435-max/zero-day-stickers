@@ -3,8 +3,6 @@ on:
   push:
     branches:
       - zero-day-ai-builder
-    paths:
-      - .github/workflows/import-bolt-diy.yml
 permissions:
   contents: write
 jobs:
